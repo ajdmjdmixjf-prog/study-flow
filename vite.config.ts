@@ -6,6 +6,11 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
+    export default defineConfig(() => {
+  return {
+    base: "/study-flow/",
+
+    plugins: [
     plugins: [
       react(),
       tailwindcss(),
